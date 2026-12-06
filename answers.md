@@ -394,3 +394,54 @@ Current User: junaid
 Disk Usage:
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda2       365G   43G  304G  13% /
+
+
+### Task 2
+
+#!/bin/bash
+
+SOURCE="$HOME/assignment/linux"
+DEST="$HOME/assignment/backups"
+TIMESTAMP=$(date +%Y-%m-%d-%H%M)
+
+if [ ! -d "$SOURCE" ]; then
+    echo "ERROR: Source directory does not exist."
+    exit 1
+fi
+
+mkdir -p "$DEST" || exit 1
+
+BACKUP="$DEST/linux-$TIMESTAMP.tar.gz"
+
+if tar -czf "$BACKUP" -C "$HOME/assignment" linux; then
+    echo "Backup created successfully."
+    echo "Backup location: $BACKUP"
+else
+    echo "ERROR: Backup failed."
+    exit 1
+fi
+
+chmod +x scripts/backup_linux.sh
+ls -l scripts/backup_linux.sh
+./scripts/backup_linux.sh
+
+Backup created successfully.
+Backup location: /home/junaid/assignment/backups/linux-2026-12-06-2149.tar.gz
+
+tar -tzf "$(ls -t ~/assignment/backups/linux-*.tar.gz | head -n 1)"
+linux/
+linux/data/
+linux/data/reports/
+linux/data/archive/
+linux/report.txt
+linux/server.log
+linux/run.sh
+
+
+
+mv ~/assignment/linux ~/assignment/linux_temp
+./scripts/backup_linux.sh
+echo $?
+
+ERROR: Source directory does not exist.
+1
