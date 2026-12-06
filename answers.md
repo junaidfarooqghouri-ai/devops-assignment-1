@@ -479,3 +479,56 @@ sudo systemctl stop apache2
 ./scripts/site_check.sh
 
 FAIL: 000
+
+
+### Task 6
+
+*/2 * * * * /home/junaid/devops-assignment-1/scripts/site_check.sh >> /home/junaid/assignment/cron.log 2>&1 
+
+junaid@junaid-Latitude-E5470:~/devops-assignment-1$ crontab -l
+*/5 * * * * /home/junaid/devops/todo-api/backkup.sh >> /home/junaid/devops/cron.log 2>&
+# 
+# Each task to run has to be defined through a single line
+# indicating with different fields when the task will be run
+# and what command to run for the task
+# 
+# To define the time you can provide concrete values for
+# minute (m), hour (h), day of month (dom), month (mon),
+# and day of week (dow) or use '*' in these fields (for 'any').
+# 
+# Notice that tasks will be started based on the cron's system
+# daemon's notion of time and timezones.
+# 
+# Output of the crontab jobs (including errors) is sent through
+# email to the user the crontab file belongs to (unless redirected).
+# 
+# For example, you can run a backup of all your user accounts
+# at 5 a.m every week with:
+# 0 5 * * 1 tar -zcf /var/backups/home.tgz /home/
+# 
+# For more information see the manual pages of crontab(5) and cron(8)
+# 
+# m h  dom mon dow   command
+*/2 * * * * /home/junaid/devops-assignment-1/scripts/site_check.sh >> /home/junaid/assignment/cron.log 2>&1
+
+
+junaid@junaid-Latitude-E5470:~/devops-assignment-1$ tail -n 10 ~/assignment/cron.log
+OK
+junaid@junaid-Latitude-E5470:~/devops-assignment-1$ wc -l ~/assignment/cron.log
+1 /home/junaid/assignment/cron.log
+
+
+Cron is a Linux scheduling utility that automatically executes commands and scripts at specified intervals.
+
+The expression */2 * * * * schedules the health check script to execute every two minutes.
+
+
+Additional Cron Expressions
+
+A. Every day at 14:30:
+
+30 14 * * *
+
+B. Every Monday to Friday at 06:00:
+
+0 6 * * 1-5
