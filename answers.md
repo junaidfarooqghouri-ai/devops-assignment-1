@@ -310,3 +310,37 @@ Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
 remote: Resolving deltas: 100% (1/1), completed with 1 local object.
 To github.com:junaidfarooqghouri-ai/devops-assignment-1.git
    f69ea16..4744b5f  main -> main
+
+
+### Part 5: Services, Environment Variables and SSH
+
+### Task 1: Apache2 Web Server Management
+
+junaid@junaid-Latitude-E5470:~/devops-assignment-1$ sudo systemctl enable apache2
+Synchronizing state of apache2.service with SysV service script with /usr/lib/systemd/systemd-sysv-install.
+Executing: /usr/lib/systemd/systemd-sysv-install enable apache2
+junaid@junaid-Latitude-E5470:~/devops-assignment-1$ sudo systemctl stop apache2
+junaid@junaid-Latitude-E5470:~/devops-assignment-1$ systemctl status apache2 --no-pager
+○ apache2.service - The Apache HTTP Server
+     Loaded: loaded (/usr/lib/systemd/system/apache2.service; enabled; preset: enabled)
+     Active: inactive (dead) since Sun 2026-12-06 20:07:24 PKT; 5s ago
+   Duration: 48.072s
+ Invocation: fcbb40e1376e4fee932e6df4701af83e
+       Docs: https://httpd.apache.org/docs/2.4/
+    Process: 27491 ExecStart=/usr/sbin/apachectl start (code=exited, status=0/SUCCESS)
+    Process: 28605 ExecStop=/usr/sbin/apachectl graceful-stop (code=exited, status=0/SUCCESS)
+   Main PID: 27491 (code=exited, status=0/SUCCESS)
+     Status: "Total requests: 1; Idle/Busy workers 100/0;Requests/sec: 0.0256; Bytes served/sec:   8 B/sec"
+   Mem peak: 9.6M
+        CPU: 331ms
+
+Difference Between systemctl start and systemctl enable
+
+The systemctl start command starts a service immediately without changing its automatic startup configuration. The systemctl enable command configures a service to start automatically at system boot without necessarily starting it immediately.
+
+Screenshots in FOlder /screenshots
+
+
+### Task 2 : Environment Variables
+
+The Export variable was exported in the original terminal session. An independently opened terminal does not inherit exported variables from that session.
