@@ -274,3 +274,39 @@ A fork allows developers to create an independent copy of another person's repos
 Code reviews help identify errors, improve code quality, maintain development standards, and encourage collaboration among team members.
 
 Both pull requests were successfully reviewed, merged, and closed.
+
+
+### Task 4
+
+Task 4: GitHub Issues
+
+I created a GitHub Issue titled "Add Part 6 notes" in my repository and assigned the documentation label.
+
+I updated the notes.md file with introductory notes about Bash scripting, system reporting, backups, health checks, and cron scheduling.
+
+I committed the changes using the Closes #N keyword in the commit message and pushed the commit to the main branch.
+
+GitHub automatically closed the referenced issue after receiving the commit.
+
+Explanation:
+
+GitHub Issues are used to track bugs, feature requests, documentation requirements, and development tasks. Closing keywords link commits with issues and automatically update their status when the changes reach the default branch.
+
+Closed Issue Link: https://github.com/junaidfarooqghouri-ai/devops-assignment-1/issues/4
+
+Commit Command: junaid@junaid-Latitude-E5470:~/devops-assignment-1$ git commit -m "Add Part 6 notes. Closes #4"
+[main 4744b5f] Add Part 6 notes. Closes #4
+ 1 file changed, 8 insertions(+)
+
+Terminal Output: 
+
+junaid@junaid-Latitude-E5470:~/devops-assignment-1$ git push origin main
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 513 bytes | 513.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To github.com:junaidfarooqghouri-ai/devops-assignment-1.git
+   f69ea16..4744b5f  main -> main
