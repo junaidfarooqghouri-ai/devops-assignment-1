@@ -344,3 +344,53 @@ Screenshots in FOlder /screenshots
 ### Task 2 : Environment Variables
 
 The Export variable was exported in the original terminal session. An independently opened terminal does not inherit exported variables from that session.
+
+
+### Task 3 : 
+
+Used SSH localhost as an alternative to my partner's machine because I was working on a single laptop. I generated a separate SSH key pair for this assignment to avoid interfering with my existing GitHub SSH configuration.
+
+The ssh-copy-id command installs the public key in the destination machine's authorized_keys file. After installing the public key, I successfully established an SSH connection without entering my user account password.
+
+The SSH_CONNECTION environment variable confirmed that the connection was established through SSH.
+
+The SCP command securely transfers files between machines using SSH. I transferred the hello-from-junaid.txt file from my assignment repository to the destination user's home directory and verified its contents.
+
+The authorized_keys file contains public keys that are permitted to authenticate with the SSH server. I verified that my assignment's public key was successfully installed in this file.
+
+The public key can be shared with remote servers to establish secure authentication.
+
+The private key must remain confidential and should never be shared. If an unauthorized person obtains an unprotected private key, they may impersonate its owner and gain unauthorized access to machines that trust the corresponding public key.
+
+{All Screenshots in Folder)
+
+
+### PART 6
+
+### TASK 1
+
+HOST=$(hostname)
+TODAY=$(date +%Y-%m-%d)
+
+echo "===== System Report ====="
+echo "Hostname: $HOST"
+echo "Date: $TODAY"
+echo "Current User: $(whoami)"
+
+echo "Disk Usage:"
+df -h /
+
+
+chmod +x scripts/sys_report.sh
+ls -l scripts/sys_report.sh
+./scripts/sys_report.sh
+
+
+junaid@junaid-Latitude-E5470:~/devops-assignment-1$ ./scripts/sys_report.sh
+===== System Report =====
+Hostname: junaid-Latitude-E5470
+Date: 2026-12-06
+Current User: junaid
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda2       365G   43G  304G  13% /
