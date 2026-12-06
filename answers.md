@@ -73,6 +73,9 @@ run.sh gets 754 means owner get All access while groups get 5 [read and execute]
 
 Screenshot in folder named Part2task2
 
+![Part 2 Task 2 - Screenshot 1](screenshots/Part2/part2task2.png)
+
+
 ### Task 3
 
 junaid@junaid-Latitude-E5470:~/assignment/linux$ printf 'INFO start\nERROR disk full\nINFO user login\nWARN slow response\nERROR timeout\nINFO user logout\nERROR disk full\nINFO backup done\nWARN memory high\nERROR timeout\nINFO restart\nERROR disk full\n' > server.log
@@ -95,6 +98,9 @@ kill sends SIGTERM (15), which asks the process to stop. It can clean up first, 
 kill -9 sends SIGKILL, which the kernel enforces immediately. There's no cleanup, so use it only when a process won't stop.
 
 Screenshot in folder named part2task4
+
+![Part 2 Task 4 - Screenshot 1](screenshots/Part2/Part2task4.png)
+
 
 ### Task 5
 
@@ -202,6 +208,9 @@ ebbea86 Add description to README
 9a1acac Add Part 2 Linux answers and screenshots
 8be3dbf Set up repository and add Part 1 answers
 
+![Part 3 Task 4 - Screenshot 1](screenshots/Part3/Part3TAsk4.png)
+
+
 
 ### Part 4
 
@@ -216,6 +225,9 @@ Merge Type: Fast-forward Merge
 The merge was a fast-forward merge because no additional commits were made on the main branch after the feature branch was created. Git moved the main branch pointer forward without creating a separate merge commit.
 
 Screenshot of git log --oneline --graph in screenshots
+
+![Part 4 Task 1 - Screenshot 1](screenshots/Part4/part4task1.png)
+
 
 ### Task 2
 
@@ -239,6 +251,11 @@ Git could not resolve the conflict automatically because both branches modified 
 
 
 SCreenshots in the folder with part4task2 named.
+
+![Part 4 Task 2 - Screenshot 1](screenshots/Part4/Part4task2%28MergeConflict%29.png)
+
+![Part 4 Task 2 - Screenshot 2](screenshots/Part4/part4task2.png)
+
 
 
 ### TAsk3 
@@ -274,6 +291,17 @@ A fork allows developers to create an independent copy of another person's repos
 Code reviews help identify errors, improve code quality, maintain development standards, and encourage collaboration among team members.
 
 Both pull requests were successfully reviewed, merged, and closed.
+
+![Part 4 Task 3 - Screenshot 1](screenshots/Part4/Part4Task3.png)
+
+![Part 4 Task 3 - Screenshot 2](screenshots/Part4/Part4Task3PR.png)
+
+![Part 4 Task 3 - Screenshot 3](screenshots/Part4/Part4Task3PRExchange.png)
+
+![Part 4 Task 3 - Screenshot 4](screenshots/Part4/Past4Task3Merged.png)
+
+![Part 4 Task 3 - Screenshot 5](screenshots/Part4/part4task3.png)
+
 
 
 ### Task 4
@@ -311,6 +339,11 @@ remote: Resolving deltas: 100% (1/1), completed with 1 local object.
 To github.com:junaidfarooqghouri-ai/devops-assignment-1.git
    f69ea16..4744b5f  main -> main
 
+![Part 4 Task 4 - Screenshot 1](screenshots/Part4/GitIssuesPart4Task4.png)
+
+![Part 4 Task 4 - Screenshot 2](screenshots/Part4/TAsk4part4graph.png)
+
+
 
 ### Part 5: Services, Environment Variables and SSH
 
@@ -340,10 +373,22 @@ The systemctl start command starts a service immediately without changing its au
 
 Screenshots in FOlder /screenshots
 
+![Part 5 Task 1 - Screenshot 1](screenshots/Part5/Part5Task1.png)
+
+![Part 5 Task 1 - Screenshot 2](screenshots/Part5/Part5Task1Last.png)
+
+![Part 5 Task 1 - Screenshot 3](screenshots/Part5/Part5task1.png)
+
+
 
 ### Task 2 : Environment Variables
 
 The Export variable was exported in the original terminal session. An independently opened terminal does not inherit exported variables from that session.
+
+![Part 5 Task 2 - Screenshot 1](screenshots/Part5/Part5Task2.png)
+
+![Part 5 Task 2 - Screenshot 2](screenshots/Part5/Part5Task2Empty.png)
+
 
 
 ### Task 3 : 
@@ -363,6 +408,15 @@ The public key can be shared with remote servers to establish secure authenticat
 The private key must remain confidential and should never be shared. If an unauthorized person obtains an unprotected private key, they may impersonate its owner and gain unauthorized access to machines that trust the corresponding public key.
 
 {All Screenshots in Folder)
+
+![Part 5 Task 3 - Screenshot 1](screenshots/Part5/Task3Part5S1.png)
+
+![Part 5 Task 3 - Screenshot 2](screenshots/Part5/Task3Part5S2.png)
+
+![Part 5 Task 3 - Screenshot 3](screenshots/Part5/Part5Task3S3.png)
+
+![Part 5 Task 3 - Screenshot 4](screenshots/Part5/Part5Task3S4.png)
+
 
 
 ### PART 6
@@ -394,6 +448,9 @@ Current User: junaid
 Disk Usage:
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda2       365G   43G  304G  13% /
+
+![Part 6 Task 1 - Screenshot 1](screenshots/Part6/p6t1-system-report.png)
+
 
 
 ### Task 2
@@ -446,6 +503,13 @@ echo $?
 ERROR: Source directory does not exist.
 1
 
+![Part 6 Task 2 - Screenshot 1](screenshots/Part6/Part6Task2S1.png)
+
+![Part 6 Task 2 - Screenshot 2](screenshots/Part6/Part6Task2S2.png)
+
+![Part 6 Task 2 - Screenshot 3](screenshots/Part6/Part6Task2S3.png)
+
+
 
 
 ### Task 3
@@ -479,6 +543,9 @@ sudo systemctl stop apache2
 ./scripts/site_check.sh
 
 FAIL: 000
+
+![Part 6 Task 3 - Screenshot 1](screenshots/Part6/Part6Task3.png)
+
 
 
 ### Task 6
@@ -532,3 +599,6 @@ A. Every day at 14:30:
 B. Every Monday to Friday at 06:00:
 
 0 6 * * 1-5
+
+![Part 6 Task 4 - Screenshot 1](screenshots/Part6/Part6Task4.png)
+
