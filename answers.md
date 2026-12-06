@@ -445,3 +445,37 @@ echo $?
 
 ERROR: Source directory does not exist.
 1
+
+
+
+### Task 3
+
+#!/bin/bash
+
+URL="http://localhost"
+
+STATUS=$(curl -s -o /dev/null -w "%{http_code}" --max-time 10 "$URL")
+
+if [ "$STATUS" = "200" ]; then
+    echo "OK"
+    exit 0
+else
+    echo "FAIL: $STATUS"
+    exit 1
+fi
+
+
+chmod +x scripts/site_check.sh
+
+
+
+
+sudo systemctl start apache2
+./scripts/site_check.sh
+
+OK
+
+sudo systemctl stop apache2
+./scripts/site_check.sh
+
+FAIL: 000
