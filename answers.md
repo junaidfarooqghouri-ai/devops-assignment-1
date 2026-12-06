@@ -240,3 +240,37 @@ Git could not resolve the conflict automatically because both branches modified 
 
 SCreenshots in the folder with part4task2 named.
 
+
+### TAsk3 
+
+PR Url :
+
+Partner Name: Affan Iqbal
+
+Partner's GitHub Username: affaniqbal1357-hue
+
+A. Contribution to Partner's Repository
+
+I forked my partner's GitHub repository and cloned it to my local machine. I created a feature branch named add-junaid-tip and added a file named tips/junaid.md containing three DevOps best practices.
+
+I committed the changes, pushed the feature branch to GitHub, and created a pull request targeting my partner's main branch. My partner reviewed the changes, provided feedback, and successfully merged the pull request.
+
+B. Reviewing Partner's Pull Request
+
+My partner forked my repository and created a branch named add-affan-tip. He added a file named tips/affan.md containing three DevOps best practices and submitted a pull request to my repository.
+
+I reviewed the proposed changes and provided two review comments, including one line-specific comment. After reviewing the contribution, I approved and successfully merged the pull request into my main branch.
+
+Pull Request Links
+
+My pull request to Affan: https://github.com/affaniqbal1357-hue/Devops-Assignment/pull/2
+
+Affan's pull request to me: https://github.com/affaniqbal1357-hue/Devops-Assignment/pull/3
+
+Understanding
+
+A fork allows developers to create an independent copy of another person's repository. A pull request allows developers to propose changes, receive feedback, and merge approved contributions into the original repository.
+
+Code reviews help identify errors, improve code quality, maintain development standards, and encourage collaboration among team members.
+
+Both pull requests were successfully reviewed, merged, and closed.
