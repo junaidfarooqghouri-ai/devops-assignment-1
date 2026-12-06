@@ -1,3 +1,20 @@
+**DevOps Assignment 1**
+
+**Full Name:** Muhammad Junaid
+
+**Roll Number:** 65377
+
+**GitHub Repository:**\
+[https://github.com/junaidfarooqghouri-ai/devops-assignment-1](https://github.com/junaidfarooqghouri-ai/devops-assignment-1)
+
+**Partner Name:** Affan Iqbal
+
+**My Pull Request to Partner:**\
+[https://github.com/affaniqbal1357-hue/Devops-Assignment/pull/2](https://github.com/affaniqbal1357-hue/Devops-Assignment/pull/2)
+
+**Partner's Pull Request to Me:**\
+[https://github.com/affaniqbal1357-hue/Devops-Assignment/pull/3](https://github.com/affaniqbal1357-hue/Devops-Assignment/pull/3)
+
 # DevOps Assignment 1
 
 ## Part 1
